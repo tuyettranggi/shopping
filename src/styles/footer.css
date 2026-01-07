@@ -1,0 +1,58 @@
+.footer {
+  background: #fff;
+  border-top: 1px solid #e5e7eb;
+  margin-top: 64px;
+}
+
+.f-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.f-inner__block h4 {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.f-inner__block a {
+  display: block;
+  font-size: 14px;
+  color: #16a34a;
+  margin-bottom: 8px;
+}
+
+.f-inner__block p {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+.f-inner__phone {
+  font-size: 18px;
+  font-weight: bold;
+  color: #16a34a;
+}
+
+.f-inner__open {
+  color: #16a34a;
+  font-weight: 500;
+}
+
+.f-inner__social,
+.f-inner__pay {
+  display: flex;
+  gap: 12px;
+  margin-top: 8px;
+  font-size: 18px;
+}
+
+.f-inner__btm {
+  background: #5a8f1b;
+  color: #fff;
+  text-align: center;
+  padding: 16px;
+  font-size: 14px;
+}

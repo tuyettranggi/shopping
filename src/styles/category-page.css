@@ -1,0 +1,20 @@
+.cat {
+  margin: 40px auto;
+  max-width: 1200px;
+  padding: 0 24px;
+}
+
+.cat__ttl {
+  font-size: 28px;
+  margin-bottom: 32px;
+}
+
+.cat__grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.cat__grid > * {
+  flex: 0 0 calc(25% - 18px);
+}
