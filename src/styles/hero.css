@@ -1,0 +1,17 @@
+.hero {
+	background: linear-gradient(rgba(255,255,255,0.9), rgba(255,255,255,0.9)), url(https://vuonhoatuoi.vn/wp-content/uploads/2025/01/bo-hoa-hong-do-LuvHeart-280x280.webp) no-repeat 0 50% / 120% auto;
+	margin-bottom: 32px;
+	padding: 80px 24px;
+	text-align: center;
+}
+
+.hero h1 {
+	font-size: 36px;
+	margin-bottom: 12px;
+}
+
+.hero p {
+	color: #6b7280;
+	font-size: 16px;
+	margin-bottom: 24px;
+}

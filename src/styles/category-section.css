@@ -1,0 +1,26 @@
+.cat-section {
+  margin-bottom: 48px;
+}
+
+.cat-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.cat-header h2 {
+  font-size: 24px;
+  margin: 0;
+}
+
+.cat-header a {
+  color: #16a34a;
+  font-size: 14px;
+}
+
+.cat-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
